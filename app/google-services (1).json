@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "659100404893",
+    "firebase_url": "https://musicplayerapp-48665-default-rtdb.firebaseio.com",
+    "project_id": "musicplayerapp-48665",
+    "storage_bucket": "musicplayerapp-48665.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659100404893:android:3598a76d6bcfb26e511874",
+        "android_client_info": {
+          "package_name": "com.example.lastsem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClXoiIZo_1u4ACXnNUqmo6sMxWhAm6OqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659100404893:android:dc26a1a08c84fc50511874",
+        "android_client_info": {
+          "package_name": "com.example.musicplayerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClXoiIZo_1u4ACXnNUqmo6sMxWhAm6OqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

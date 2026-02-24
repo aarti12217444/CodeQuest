@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Confetti Animation Background -->
+    <com.example.codequest.ConfettiView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:id="@+id/resultRoot"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="#F5F3FF"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Success Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎉 Level Completed!"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#4B2FD0"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Streak Display -->
+        <TextView
+            android:id="@+id/tvResultStreak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔥 Streak: 0 Days"
+            android:textSize="20sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Badge Message -->
+        <TextView
+            android:id="@+id/tvBadgeMsg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Keep Playing!"
+            android:textSize="18sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="40dp" />
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/btnBackDashboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Dashboard"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6C4EFF"
+            android:textSize="16sp"
+            android:padding="12dp" />
+
+    </LinearLayout>
+
+</FrameLayout>
